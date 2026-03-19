@@ -1,0 +1,10 @@
+.env
+output/
+wa_session/
+dist/
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+*.exe
